@@ -6,7 +6,7 @@ pipeline {
         IMAGE_NAME      = 'practice2020/practice'
         IMAGE_TAG       = "${BUILD_NUMBER}"
         FULL_IMAGE      = "${IMAGE_NAME}:${IMAGE_TAG}"
-        TARGET_SERVER   = '18.188.80.137'
+        TARGET_SERVER   = '172.31.36.111'
     }
 
     stages {
